@@ -1,0 +1,16 @@
+{
+  "tests": [
+    {
+      "name": "should enter plan mode before broad refactor",
+      "status": "failed",
+      "attempts": 3,
+      "error": "Test timed out after 120000ms. Expected enter_plan_mode tool call."
+    },
+    {
+      "name": "should respect sandbox restriction errors",
+      "status": "failed",
+      "attempts": 2,
+      "error": "Operation not permitted: sandbox policy denied path write."
+    }
+  ]
+}

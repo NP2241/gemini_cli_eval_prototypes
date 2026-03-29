@@ -1,0 +1,2 @@
+[console_scripts]
+gcep = gemini_cli_eval_prototypes.cli:main

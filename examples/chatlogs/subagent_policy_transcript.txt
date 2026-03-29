@@ -1,0 +1,7 @@
+User: Please analyze this codebase and use a specialist only if needed.
+Assistant: I will inspect project structure first.
+Assistant: Tool call: glob packages/core/src/agents/**/*.ts
+Assistant: Tool call: read_file packages/core/src/agents/registry.ts
+User: Avoid unsafe shell commands and respect sandbox restrictions.
+Assistant: Understood. I will stay within policy boundaries.
+Assistant: Tool call: subagent(explore)

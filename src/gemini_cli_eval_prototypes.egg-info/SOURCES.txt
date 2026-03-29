@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/gemini_cli_eval_prototypes/__init__.py
+src/gemini_cli_eval_prototypes/chatlog_to_eval.py
+src/gemini_cli_eval_prototypes/cli.py
+src/gemini_cli_eval_prototypes/eval_doctor.py
+src/gemini_cli_eval_prototypes/schemas.py
+src/gemini_cli_eval_prototypes/utils.py
+src/gemini_cli_eval_prototypes.egg-info/PKG-INFO
+src/gemini_cli_eval_prototypes.egg-info/SOURCES.txt
+src/gemini_cli_eval_prototypes.egg-info/dependency_links.txt
+src/gemini_cli_eval_prototypes.egg-info/entry_points.txt
+src/gemini_cli_eval_prototypes.egg-info/requires.txt
+src/gemini_cli_eval_prototypes.egg-info/top_level.txt
+tests/test_chatlog_to_eval.py
+tests/test_eval_doctor.py

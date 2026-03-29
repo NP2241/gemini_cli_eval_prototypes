@@ -1,0 +1,25 @@
+{
+  "session_id": "demo-001",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Fix lint issues in src/utils.ts and use tools efficiently."
+    },
+    {
+      "role": "assistant",
+      "content": "I'll inspect the file and run formatting/lint tools."
+    },
+    {
+      "role": "assistant",
+      "content": "Tool call: run_shell_command npm run lint --fix"
+    },
+    {
+      "role": "assistant",
+      "content": "Tool call: read_file src/utils.ts"
+    },
+    {
+      "role": "user",
+      "content": "Also, do not commit changes automatically."
+    }
+  ]
+}

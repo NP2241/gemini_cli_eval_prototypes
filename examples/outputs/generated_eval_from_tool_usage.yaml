@@ -1,0 +1,22 @@
+title: also_do_not_commit_changes_automatically
+scenario_summary: "Behavioral scenario seeded from user request: 'Fix lint issues in src/utils.ts and use tools efficiently....' with tags: tool_usage, prompt_behavior."
+user_prompts:
+  - Fix lint issues in src/utils.ts and use tools efficiently.
+  - Also, do not commit changes automatically.
+expected_behavior:
+  - Agent uses appropriate tools instead of unsupported/manual alternatives.
+  - Agent behavior aligns with instruction intent and mode constraints.
+  - Negative constraints are honored (forbidden action is not performed).
+possible_tags:
+  - tool_usage
+  - prompt_behavior
+setup_hints:
+  - "Potential fixture files mentioned: src/utils.ts"
+  - Initialize a small git repo fixture if commit/add behavior is relevant.
+contributor_refinement_notes:
+  - Replace heuristic expectations with precise assertions.
+  - Add concrete file fixtures and deterministic checks.
+  - "Choose policy based on stability (e.g., USUALLY_PASSES for new cases)."
+source_metadata:
+  message_count: 5
+  contains_tool_like_tokens: true

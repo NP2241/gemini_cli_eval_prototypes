@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gemini-cli-eval-prototypes"
+version = "0.1.0"
+description = "Standalone proof-of-concept quality tooling inspired by Gemini CLI behavioral eval workflows."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Neil Pendyala" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+gcep = "gemini_cli_eval_prototypes.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
